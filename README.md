@@ -1,21 +1,28 @@
-# oisaso
+<img src="banner.svg" width="100%" alt="oisaso">
 
-**Python automation / web scraping / bug fixes / bots.**
+I build Windows apps, bots, scrapers and small web tools, and I fix code that almost works.
 
-I build small, reliable tools that remove repetitive work, and fix code that almost works.
+## Horny Clipper
 
-## Public demos
+<a href="https://github.com/oisaso/horny-clipper"><img src="window.png" width="100%" alt="Horny Clipper, with clips sorted by day and game"></a>
 
-| Project | What it shows |
-|---|---|
-| [quotes-scraper](https://github.com/oisaso/quotes-scraper) | Polite scraper: pagination, retry with backoff, rate limiting, clean CSV/JSON export. Zero dependencies. |
-| [broken-code-fix](https://github.com/oisaso/broken-code-fix) | Six real defects in AI-style code, each reproduced by a failing test, then fixed. Before/after suite. |
-| [discord-ticket-bot](https://github.com/oisaso/discord-ticket-bot) | Role-gated support ticket bot with persistence and transcripts. Demoable without a Discord token. |
+Press a key and the last seconds of your game are a clip. A native Windows app with motion blur, eight themes, your own sounds and backgrounds, and updates that install themselves. Built from [Vial](https://github.com/bentsignal/vial) by bentsignal, in [Blood](https://github.com/anomalyco/blood).
 
-## What I work with
+**[Download for Windows](https://github.com/oisaso/horny-clipper/releases/latest/download/HornyClipper-Setup.exe)** &nbsp;·&nbsp; [See the code](https://github.com/oisaso/horny-clipper)
 
-Python / JavaScript / web scraping / automation / API integrations / Discord bots / debugging / testing
+## More work
 
-## Availability
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/oisaso/trademargin"><img src="trade.png" alt="TradeMargin"></a><h3><a href="https://github.com/oisaso/trademargin">TradeMargin</a></h3>What a job really pays per hour, after driving, materials, fees and overhead. <a href="https://oisaso.github.io/trademargin/">Try it in your browser</a>.</td>
+<td width="50%" valign="top"><a href="https://github.com/oisaso/discord-ticket-bot"><img src="ticket.png" alt="Discord ticket bot"></a><h3><a href="https://github.com/oisaso/discord-ticket-bot">Discord ticket bot</a></h3>Support tickets with staff roles and transcripts. Try the whole thing without a Discord token.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/oisaso/quotes-scraper"><img src="quotes.png" alt="Quotes scraper"></a><h3><a href="https://github.com/oisaso/quotes-scraper">Quotes scraper</a></h3>Retries, rate limits, and clean CSV and JSON. Plain Python, nothing to install.</td>
+<td width="50%" valign="top"><a href="https://github.com/oisaso/broken-code-fix"><img src="bugs.png" alt="Broken code, fixed"></a><h3><a href="https://github.com/oisaso/broken-code-fix">Broken code, fixed</a></h3>Six real bugs, each caught by a failing test, then fixed and explained.</td>
+</tr>
+</table>
 
-Open for small, fixed-scope work. Message me with what's broken or what you want automated.
+## Work with me
+
+I take small jobs with a clear finish: an automation, a scraper, a Discord bot, or a bug nobody can find. [Open an issue](https://github.com/oisaso/oisaso/issues/new) and tell me what's broken or what you want automated. Issues are public, so leave out anything private.
