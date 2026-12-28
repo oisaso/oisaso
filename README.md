@@ -19,7 +19,7 @@ Press a key and the last seconds of your game are a clip. A native Windows app w
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/oisaso/quotes-scraper"><img src="quotes.png" alt="Quotes scraper"></a><h3><a href="https://github.com/oisaso/quotes-scraper">Quotes scraper</a></h3>Retries, rate limits, and clean CSV and JSON. Plain Python, nothing to install.</td>
-<td width="50%" valign="top"><a href="https://github.com/oisaso/broken-code-fix"><img src="bugs.png" alt="Broken code, fixed"></a><h3><a href="https://github.com/oisaso/broken-code-fix">Broken code, fixed</a></h3>Six real bugs, each caught by a failing test, then fixed and explained.</td>
+<td width="50%" valign="top"><a href="https://github.com/oisaso/broken-code-fix"><img src="bugs.png" alt="Broken code, fixed"></a><h3><a href="https://github.com/oisaso/broken-code-fix">Broken code, fixed</a></h3>Six bugs, each caught by a failing test, then fixed and explained.</td>
 </tr>
 </table>
 
